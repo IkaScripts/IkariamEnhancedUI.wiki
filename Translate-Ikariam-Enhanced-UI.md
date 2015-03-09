@@ -9,7 +9,7 @@ To help translate Ikariam Enhanced UI, you need to create an account on Transife
 
 ## Become part of the project
 After registering, you can join the Ikariam Enhanced UIproject from its [project page](https://www.transifex.com/projects/p/IkariamEnhancedUI/). To receive email updates, for example when a file has changed, click `Watch project` in the header.
-![Watch project button](http://i39.servimg.com/u/f39/13/05/66/04/watch_10.png)
+![Watch project button](http://i38.servimg.com/u/f39/13/05/66/04/watch_10.png)
 
 The next step depends on whether the language you want to translate to has already been set up.
 
@@ -20,7 +20,7 @@ Your request must be confirmed by a team coordinator before you can start transl
 
 ### The language you want to translate is not available
 Click `Request language`, then select your language. When selecting for a language, keep in mind that all language names are in English and searching for language codes like `en` doesn't work. After selecting a language, click `Submit` and wait for a team manager to confirm your request. Once you are confirmed, you can start translating.
-![Request language button](http://i39.servimg.com/u/f39/13/05/66/04/reques10.png)
+![Request language button](http://i38.servimg.com/u/f39/13/05/66/04/reques10.png)
 
 ## Translate
 A short introduction on the translator can be found in the [Transifex support portal](http://support.transifex.com/customer/portal/articles/972120-introduction-to-the-web-editor).
