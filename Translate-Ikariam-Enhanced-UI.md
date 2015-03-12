@@ -29,7 +29,7 @@ A short introduction on the translator can be found in the [Transifex support po
 The [glossary](https://www.transifex.com/projects/p/IkariamEnhancedUI/glossary) of the project is for phrases or words that have different translations in a language. Add those words to the glossary to keep the translation of Ikariam Enhanced UI consistent. All words with a glossary entry are highlighted in the original language and the translation is provided to you.
 
 ## Translations outside of Ikariam Enhanced UI
-There is only the translation for Ikariam Core, but you are able to translate these files too, if you follow the steps in this manual. If you want to be notified about new translations for this project, please also click the watch project button.
+There is only the translation for Ikariam Core, but you are able to translate these files too, if you follow the steps in this manual ([Manual for translating Ikariam Core](https://github.com/IkaScripts/IkariamCore/wiki/Translate-Ikariam-Core)). If you want to be notified about new translations for this project, please also click the [watch project button](https://www.transifex.com/projects/p/IkariamCore/).
 
 ## FAQ
 ### How do I translate more than one language?
